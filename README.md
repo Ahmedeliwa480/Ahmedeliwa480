@@ -2,14 +2,14 @@
 
 <img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/header.svg" alt="Ahmed Eliwa, Data Scientist and ML Engineer" width="100%" />
 
-Turning data into forecasts, classifiers and dashboards that businesses can act on.
+**Turning data into forecasts, classifiers and dashboards that businesses can act on.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Eliwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mohamed-eliwa)
 [![Email](https://img.shields.io/badge/Email-ahmedeliwa5928@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedeliwa5928@gmail.com)
 
 </div>
 
----
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg" width="100%" alt="" /></div>
 
 ## About
 
@@ -27,6 +27,8 @@ Turning data into forecasts, classifiers and dashboards that businesses can act 
 - **Dashboards:** Power BI and Streamlit
 - **Web apps:** PHP / Laravel business systems and Arabic web apps
 
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg" width="100%" alt="" /></div>
+
 ## Tech stack
 
 <div align="center">
@@ -34,6 +36,8 @@ Turning data into forecasts, classifiers and dashboards that businesses can act 
 <img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/skills.svg" alt="Python, SQL, Pandas, NumPy, scikit-learn, XGBoost, TensorFlow, PyTorch, Power BI, Streamlit, Jupyter, FastAPI, PHP, Laravel, Git" width="100%" />
 
 </div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg" width="100%" alt="" /></div>
 
 ## Featured projects
 
