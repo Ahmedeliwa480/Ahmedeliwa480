@@ -1,8 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ahmed Eliwa 👋
-
-### Data Scientist & Machine Learning Engineer
+<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/header.svg" alt="Ahmed Eliwa, Data Scientist and ML Engineer" width="100%" />
 
 Turning data into forecasts, classifiers and dashboards that businesses can act on.
 
@@ -27,26 +25,13 @@ Turning data into forecasts, classifiers and dashboards that businesses can act 
 - **Classification:** customer churn and employee attrition prediction
 - **NLP:** resume-screening assistant
 - **Dashboards:** Power BI and Streamlit
-- **Web apps:** PHP / Laravel business systems (sales, CRM, ERP)
+- **Web apps:** PHP / Laravel business systems and Arabic web apps
 
 ## Tech stack
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/skills.svg" alt="Python, SQL, Pandas, NumPy, scikit-learn, XGBoost, TensorFlow, PyTorch, Power BI, Streamlit, Jupyter, FastAPI, PHP, Laravel, Git" width="100%" />
 
 </div>
 
@@ -54,8 +39,9 @@ Turning data into forecasts, classifiers and dashboards that businesses can act 
 
 | Project | What it is |
 | --- | --- |
-| [house-price-project](https://github.com/Ahmedeliwa480/house-price-project) | House price prediction notebook |
-| [sales-ai-system](https://github.com/Ahmedeliwa480/sales-ai-system) | Sales management system with AI, built on Laravel |
-| [vet-smart-manager](https://github.com/Ahmedeliwa480/vet-smart-manager) | Veterinary clinic management app |
-| [football_scraper](https://github.com/Ahmedeliwa480/football_scraper) | Python football data scraper |
-| [portfolio_Ahmed](https://github.com/Ahmedeliwa480/portfolio_Ahmed) | Personal portfolio site |
+| [house-price-project](https://github.com/Ahmedeliwa480/house-price-project) | End-to-end ML web app that predicts house prices in India: data cleaning and model training in a notebook, FastAPI backend, React frontend |
+| [sales-ai-system](https://github.com/Ahmedeliwa480/sales-ai-system) | Laravel sales and inventory system: products, customers, suppliers, invoices, purchases, warehouses and treasury, plus a Python API service |
+| [vet-smart-manager](https://github.com/Ahmedeliwa480/vet-smart-manager) | Arabic PWA for a veterinary clinic: cases, farms and income/expense tracking, mobile first |
+| [football_scraper](https://github.com/Ahmedeliwa480/football_scraper) | Python scraper that collects daily match results from yallakora.com into PostgreSQL |
+| [CRM](https://github.com/Ahmedeliwa480/CRM) | PHP JSON API for employee records: create, read, update, delete and file upload |
+| [portfolio_Ahmed](https://github.com/Ahmedeliwa480/portfolio_Ahmed) | Personal portfolio site with CV |
