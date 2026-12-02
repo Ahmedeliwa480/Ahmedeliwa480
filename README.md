@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/header.svg?v=2" alt="Ahmed Eliwa, Data Scientist and ML Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/header.svg?v=3" alt="Ahmed Eliwa, Data Scientist and ML Engineer" width="100%" />
 
 **Turning data into forecasts, classifiers and dashboards that businesses can act on.**
 
@@ -9,7 +9,7 @@
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=2" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
 
 ## About
 
@@ -27,17 +27,17 @@
 - **Dashboards:** Power BI and Streamlit
 - **Web apps:** PHP / Laravel business systems and Arabic web apps
 
-<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=2" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
 
 ## Tech stack
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/skills.svg?v=2" alt="Python, SQL, Pandas, NumPy, scikit-learn, XGBoost, TensorFlow, PyTorch, Power BI, Streamlit, Jupyter, FastAPI, PHP, Laravel, Git" width="100%" />
+<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/skills.svg?v=3" alt="Python, SQL, Pandas, NumPy, scikit-learn, XGBoost, TensorFlow, PyTorch, Power BI, Streamlit, Jupyter, FastAPI, PHP, Laravel, Git" width="100%" />
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=2" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
 
 ## Featured projects
 
