@@ -9,7 +9,7 @@
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider-line.svg" width="100%" alt="" /></div>
 
 ## About
 
@@ -27,7 +27,7 @@
 - **Dashboards:** Power BI and Streamlit
 - **Web apps:** PHP / Laravel business systems and Arabic web apps
 
-<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider-line.svg" width="100%" alt="" /></div>
 
 ## Tech stack
 
@@ -37,7 +37,7 @@
 
 </div>
 
-<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider.svg?v=3" width="100%" alt="" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/divider-line.svg" width="100%" alt="" /></div>
 
 ## Featured projects
 
