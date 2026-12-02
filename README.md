@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/header.svg?v=3" alt="Ahmed Eliwa, Data Scientist and ML Engineer" width="100%" />
+<img src="https://raw.githubusercontent.com/Ahmedeliwa480/Ahmedeliwa480/main/assets/globe-header.svg" alt="Ahmed Eliwa, Data Scientist and ML Engineer" width="100%" />
 
 **Turning data into forecasts, classifiers and dashboards that businesses can act on.**
 
