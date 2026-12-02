@@ -59,12 +59,3 @@ Turning data into forecasts, classifiers and dashboards that businesses can act 
 | [vet-smart-manager](https://github.com/Ahmedeliwa480/vet-smart-manager) | Veterinary clinic management app |
 | [football_scraper](https://github.com/Ahmedeliwa480/football_scraper) | Python football data scraper |
 | [portfolio_Ahmed](https://github.com/Ahmedeliwa480/portfolio_Ahmed) | Personal portfolio site |
-
-## GitHub stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Ahmedeliwa480&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmedeliwa480&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
