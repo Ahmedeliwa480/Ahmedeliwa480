@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Ahmed Eliwa, Data Scientist and ML Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#14305c"/></linearGradient>
+    <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/><stop offset="1" stop-color="#3fb9a8" stop-opacity="0.35"/></linearGradient>
+  </defs>
+  <style>
+    .name{font:700 46px 'Segoe UI',Arial,sans-serif;fill:#ffffff}
+    .sub{font:500 24px 'Courier New',monospace;fill:#8cc4ff}
+  </style>
+  <rect width="1000" height="240" rx="14" fill="url(#bg)"/>
+  <g>
+    <path d="M0 200 C150 160 300 240 500 200 S850 160 1000 200 V240 H0 Z" fill="url(#w)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 200 C150 160 300 240 500 200 S850 160 1000 200 V240 H0 Z;M0 200 C150 240 300 160 500 200 S850 240 1000 200 V240 H0 Z;M0 200 C150 160 300 240 500 200 S850 160 1000 200 V240 H0 Z"/>
+    </path>
+    <path d="M0 215 C200 185 350 245 550 215 S850 190 1000 215 V240 H0 Z" fill="#58a6ff" fill-opacity="0.18">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 215 C200 185 350 245 550 215 S850 190 1000 215 V240 H0 Z;M0 215 C200 245 350 185 550 215 S850 240 1000 215 V240 H0 Z;M0 215 C200 185 350 245 550 215 S850 190 1000 215 V240 H0 Z"/>
+    </path>
+  </g>
+  <circle cx="880" cy="60" r="4" fill="#58a6ff"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="930" cy="95" r="3" fill="#3fb9a8"><animate attributeName="opacity" values="1;0.2;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="110" cy="50" r="3" fill="#3fb9a8"><animate attributeName="opacity" values="0.2;1;0.2" dur="5s" repeatCount="indefinite"/></circle>
+  <text x="500" y="100" text-anchor="middle" class="name">Ahmed Eliwa
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/></text>
+  <clipPath id="c0"><rect x="180" y="150" height="50" width="0">
+    <animate attributeName="width" dur="9.0s" repeatCount="indefinite" keyTimes="0;0.0000;0.0400;0.2667;0.3067;1" values="0;0;640;640;0;0"/></rect></clipPath>
+  <text x="500" y="182" text-anchor="middle" clip-path="url(#c0)" class="sub">Data Scientist &amp; ML Engineer</text>
+  <clipPath id="c1"><rect x="180" y="150" height="50" width="0">
+    <animate attributeName="width" dur="9.0s" repeatCount="indefinite" keyTimes="0;0.3333;0.3733;0.6000;0.6400;1" values="0;0;640;640;0;0"/></rect></clipPath>
+  <text x="500" y="182" text-anchor="middle" clip-path="url(#c1)" class="sub">Forecasting  |  Classification  |  NLP</text>
+  <clipPath id="c2"><rect x="180" y="150" height="50" width="0">
+    <animate attributeName="width" dur="9.0s" repeatCount="indefinite" keyTimes="0;0.6667;0.7067;0.9333;0.9733;1" values="0;0;640;640;0;0"/></rect></clipPath>
+  <text x="500" y="182" text-anchor="middle" clip-path="url(#c2)" class="sub">Python  |  SQL  |  Dashboards</text>
+</svg>
