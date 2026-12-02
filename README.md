@@ -1,71 +1,70 @@
 <div align="center">
 
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" width="60%"/><br>
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="40%"/><br>
+# Hi, I'm Ahmed Eliwa 👋
 
-### 👋 Hi, I'm Ahmed Eliwa  
-### 📊 Data Scientist | 🤖 Machine Learning Enthusiast
+### Data Scientist & Machine Learning Engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Eliwa-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/ahmed-mohamed-eliwa)
-![Profile Views](https://komarev.com/ghpvc/?username=ahmed-mohamed-eliwa&color=orange)
+Turning data into forecasts, classifiers and dashboards that businesses can act on.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Eliwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mohamed-eliwa)
+[![Email](https://img.shields.io/badge/Email-ahmedeliwa5928@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedeliwa5928@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 Tech Stack (Data Science Track)
+## About
 
+- 🎓 Computer Science student, Al Nahda University (2023 - 2027)
+- 📊 DEPI Data Scientist track, ITI Machine Learning Foundations
+- 🔭 I build demand forecasting, churn and attrition models, NLP tools and BI dashboards
+- 🌍 I work in Arabic and English
+- 📫 Open to data science, ML and analytics roles and freelance projects
 
-![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=black)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=flat&logo=mysql&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=googlecolab)
-![VSCode](https://img.shields.io/badge/VSCode-0078D4?style=flat&logo=visual-studio-code)
-![Git](https://img.shields.io/badge/Git-E44C30?style=flat&logo=git)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql)
+## What I work on
 
----
+- **Forecasting:** demand forecasting with XGBoost and scikit-learn
+- **Classification:** customer churn and employee attrition prediction
+- **NLP:** resume-screening assistant
+- **Dashboards:** Power BI and Streamlit
+- **Web apps:** PHP / Laravel business systems (sales, CRM, ERP)
 
-## 👨‍💻 About Me
-
-- 📚 Currently learning **Data Science, Machine Learning & AI**
-- 🐧 Exploring **GNU/Data Engineering tools**
-- 💬 Ask me about **Data Analysis, ML Models, Python**
-- ⚡ Fun fact: **80% of Data Science work is data cleaning**
-
----
-## 📊 Data Science & ML Analytics
+## Tech stack
 
 <div align="center">
 
-### 🧠 Core Data Skills
-![Python](https://img.shields.io/badge/Python-90%25-FFD43B?style=flat)
-![SQL](https://img.shields.io/badge/SQL-80%25-003B57?style=flat)
-![Statistics](https://img.shields.io/badge/Statistics-75%25-4CAF50?style=flat)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-85%25-2196F3?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
----
+</div>
 
-### 🤖 Machine Learning Stack
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-Advanced-F7931E?style=flat)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-Intermediate-FF6F00?style=flat)
-![PyTorch](https://img.shields.io/badge/PyTorch-Intermediate-EE4C2C?style=flat)
+## Featured projects
 
----
+| Project | What it is |
+| --- | --- |
+| [house-price-project](https://github.com/Ahmedeliwa480/house-price-project) | House price prediction notebook |
+| [sales-ai-system](https://github.com/Ahmedeliwa480/sales-ai-system) | Sales management system with AI, built on Laravel |
+| [vet-smart-manager](https://github.com/Ahmedeliwa480/vet-smart-manager) | Veterinary clinic management app |
+| [football_scraper](https://github.com/Ahmedeliwa480/football_scraper) | Python football data scraper |
+| [portfolio_Ahmed](https://github.com/Ahmedeliwa480/portfolio_Ahmed) | Personal portfolio site |
 
-### 📈 Data Science Workflow
-🟢 **Collect & Clean Data**  
-🟡 **EDA & Feature Engineering**  
-🔵 **Model Training & Tuning**  
-🟣 **Evaluation & Insights**  
-⚫ **Deployment & Monitoring**
+## GitHub stats
+
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Ahmedeliwa480&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmedeliwa480&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
